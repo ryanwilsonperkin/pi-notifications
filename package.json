@@ -1,0 +1,14 @@
+{
+  "name": "pi-notifications",
+  "version": "1.0.0",
+  "description": "Pi extension that sends desktop notifications via iTerm2 OSC escape sequences when pi completes a response",
+  "keywords": ["pi-package"],
+  "pi": {
+    "extensions": ["./src/index.ts"]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-agent-core": "*",
+    "@mariozechner/pi-ai": "*"
+  }
+}
